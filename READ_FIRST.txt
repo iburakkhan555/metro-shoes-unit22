@@ -1,0 +1,25 @@
+METRO SHOES — UNIT 22 AI-ASSISTED PROTOTYPE
+============================================
+1. Extract the ZIP completely. Open Metro_Shoes_Professional.
+2. Close any old TechHub or Metro Shoes Node terminal (Ctrl+C).
+3. Double-click START_METRO_SHOES.bat. Keep the command window open.
+4. Open http://localhost:3000 in Chrome. If needed, open VS Code in this folder and run: node server.js
+No npm install or hosting required. Node.js is already installed on your computer.
+
+CUSTOMER DEMONSTRATION
+Browse products, choose a size, add to bag, update quantities, apply METRO10.
+Register with fictional name, email test@example.com, phone +923001234567 and password Test12345.
+Sign in; choose COD or demo card, enter a fictional address, place an order. Open Account > Order history.
+STAFF DEMONSTRATION
+Sign out, sign in with admin@metro.example / MetroAdmin123. Open Staff portal at the bottom.
+Record contact outcome to Confirm; move through picking, dispatch (record tracking details), out for delivery, delivered.
+Check reserved/on-hand/available inventory and movement history. Test cancellation on another order.
+Sign back in as customer and request a return; staff may receive a resellable return and stock is restored.
+All data is local under data/store.json (created at first run). Use fictional data only. Do not publish this demo as a live store.
+
+DESIGN (EDITABLE FIGMA)
+https://www.figma.com/design/idDsNQdb1JAcoafktapRdY
+Six screens: storefront, account, checkout, tracking, staff dashboard, mobile. Figma photo upload failed in the build environment; image areas are placeholders in the design. Actual product images are included offline in the running app. Generated illustrations are not actual Metro Shoes stock photos. Figma values are sample UI data.
+
+EVIDENCE AND ASSIGNMENT
+Evidence/Automated_test_results.txt contains actual backend checks executed by AI in a local test environment. The browser screenshot test was blocked by the environment; take screenshots yourself. The included Word workbook is an earlier fill-in report structure, not a finished report; use the updated coverage document for actual prototype features. Capture genuine peer feedback on problem, solution and strategy and disclose AI use. Do not claim independent implementation or complete criteria that are not met. Ask your tutor what AI assistance is permitted.
